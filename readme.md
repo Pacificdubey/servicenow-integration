@@ -411,10 +411,10 @@ Create `.github/CODEOWNERS`:
 
 ```
 # Default fallback
-*                           @global-data-analytics/platform-team
+*                           @pacific-test/platform-team
 
 # API changes
-api/                        @global-data-analytics/data-github_admin
+api/                        @pacific-test/github_admin
 
 # DB changes
 db/                         @prashant-dubey_mcdcorp
